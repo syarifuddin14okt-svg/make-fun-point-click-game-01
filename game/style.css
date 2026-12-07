@@ -1,0 +1,18 @@
+/* The Tidepool Alchemist — page shell. The game itself is painted on canvas. */
+* { box-sizing: border-box; }
+html, body {
+  margin: 0; padding: 0; min-height: 100%;
+  background: radial-gradient(1200px 700px at 50% 30%, #2b2148 0%, #171126 55%, #0b0716 100%);
+  font-family: Georgia, "Times New Roman", serif;
+}
+#stage-wrap {
+  min-height: 100vh; display: flex; flex-direction: column;
+  align-items: center; justify-content: center; gap: 10px; padding: 18px;
+}
+#game {
+  width: min(1280px, 96vw); height: auto; display: block;
+  border-radius: 14px; cursor: default;
+  box-shadow: 0 24px 70px rgba(0,0,0,.65), 0 0 0 3px #3a2b57, 0 0 90px rgba(94,234,212,.12);
+  background: #1b1430;
+}
+#fallback { color: #b9a8d9; font-size: 14px; margin: 0; text-align: center; }
